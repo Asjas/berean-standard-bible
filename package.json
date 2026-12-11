@@ -34,7 +34,7 @@
     "@tailwindcss/vite": "4.3.5",
     "@tanstack/eslint-plugin-router": "1.163.0",
     "@tanstack/router-plugin": "1.170.1",
-    "@tauri-apps/cli": "2.12.6",
+    "@tauri-apps/cli": "2.13.0",
     "@total-typescript/ts-reset": "0.6.1",
     "@trivago/prettier-plugin-sort-imports": "6.1.2",
     "@types/node": "25.9.13",
